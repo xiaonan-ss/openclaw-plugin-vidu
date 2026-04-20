@@ -9,12 +9,12 @@ metadata:
       env:
         - VIDU_API_KEY
     emoji: "🎬"
-    homepage: https://www.vidu.com
+    homepage: https://platform.vidu.com
 ---
 
 # Vidu Video Generation Provider
 
-A video generation provider plugin for [OpenClaw](https://github.com/openclaw/openclaw) that integrates with the [Vidu API](https://www.vidu.com).
+A video generation provider plugin for [OpenClaw](https://github.com/openclaw/openclaw) that integrates with the [Vidu API](https://platform.vidu.com).
 
 ## Features
 
@@ -40,6 +40,6 @@ A video generation provider plugin for [OpenClaw](https://github.com/openclaw/op
 
 ## Setup
 
-1. Get an API key from [Vidu](https://www.vidu.com)
+1. Get an API key from [Vidu](https://platform.vidu.com)
 2. Set `VIDU_API_KEY` in your environment
 3. Install this plugin via ClawHub: `clawhub install vidu-video-generation`
